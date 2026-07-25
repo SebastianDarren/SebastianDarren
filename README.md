@@ -41,7 +41,10 @@ struct Developer {
     let name = "Sebastian Darren"
     let pronouns = "He/Him"
     let academy = "Apple Developer Academy"
-    let currentLearning = "iOS Engineering (Swift, SwiftUI, Modern Architecture)"
+    
+    let currentLearning = """
+    iOS Engineering (Swift, SwiftUI, & Modern Architecture)
+    """
     
     let collaborationInterests = [
         "iOS Development / Engineering 📱",
@@ -51,6 +54,9 @@ struct Developer {
     ]
     
     func valueProposition() -> String {
-        return "Building user-centric iOS products backed by AI, data-driven decisions, and strong storytelling."
+        return """
+        Building user-centric iOS products backed by AI,
+        data-driven decisions, and strong storytelling.
+        """
     }
 }
