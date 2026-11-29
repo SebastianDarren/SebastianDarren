@@ -1,183 +1,131 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Sebastian Darren. I build iOS apps that can see.">
+</picture>
 
-  <!-- Header Banner Dynamic -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,33,0,100&height=220&section=header&text=Sebastian%20Darren&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" />
+<br/><br/>
 
-  <!-- Animated Typing Effect -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=20&pause=1000&color=007ACC&center=true&vCenter=true&width=650&lines=Apple+Developer+Academy+Learner+%F0%9F%8F%EB;iOS+%2F+SwiftUI+Engineer+%F0%9F%93%B1;Data+Science+%26+Deep+Learning+Explorer+%F0%9F%A0%A0;Product+Strategist+%26+Public+Speaker+%F0%9F%8E%99%EF%B8%8F" alt="Typing SVG" />
-  </a>
+I'm Sebastian, a Computer Science student and a learner at the Apple Developer Academy. Most of my time goes into building iOS apps with Swift and SwiftUI, but I also do frontend work for the web, and I spend a lot of hours on data science, machine learning, deep learning and AI.
 
-  <br/><br/>
+The part I enjoy most is when an app stops being just screens and starts understanding something. A camera that knows which chord you're holding. A form that tells a nurse who needs help first. Thousands of comments that quietly show how people feel about electric cars. Outside of code, I like the product side of things, and I don't mind being the one who pitches it.
 
-  <!-- Social Badges -->
-  <a href="mailto:Sebastiandarren88@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get_In_Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/SebastianDarren">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/basdarr">
-    <img src="https://img.shields.io/badge/Instagram-@basdarr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Pronouns-He%2FHim-21262d?style=for-the-badge&logo=apple&logoColor=white" />
+<br/>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-into-dark.svg">
+  <img src="./assets/section-into-light.svg" width="100%" alt="What I'm into">
+</picture>
 
----
+<br/><br/>
 
-## 🚀 The Story & Journey
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/interests-dark.svg">
+  <img src="./assets/interests-light.svg" width="100%" alt="iOS, frontend, machine learning, deep learning and AI">
+</picture>
 
-<table border="0">
-  <tr>
-    <td width="60%" valign="top">
-      <h3>👋 Welcome to My Space!</h3>
-      <p>
-        Saya adalah seorang <b>Computer Science Student</b> yang saat ini terpilih sebagai learner di <b>Apple Developer Academy</b>. Fokus utama saya adalah mendalami ekosistem <b>iOS Engineering</b> (Swift & SwiftUI) untuk membangun aplikasi mobile yang indah, responsif, dan kaya fitur.
-      </p>
-      <p>
-        Bagi saya, kodingan yang bagus baru setengah dari perjalanan. Saya selalu memadukan <i>Clean Code</i> dengan wawasan <b>Data Science</b>, strategi <b>Product Management</b>, serta penyampaian ide melalui <b>Public Speaking & Marketing</b> agar produk yang dibuat benar-benar memberikan dampak nyata.
-      </p>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=400&q=80" width="100%" style="border-radius:12px;" alt="iOS Development" />
-      <br/>
-      <sub><i>Crafting Native Apple Experiences</i></sub>
-    </td>
-  </tr>
-</table>
+<br/><br/>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg">
+  <img src="./assets/section-work-light.svg" width="100%" alt="Selected work">
+</picture>
 
-## 💡 What I'm Up To & Looking For
+<br/><br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🌱 Current Focus</h4>
-      <hr/>
-      <ul>
-        <li><b>🏫 Apple Developer Academy:</b> Aktif berkolaborasi dan memecahkan masalah nyata menggunakan metode Challenge-Based Learning.</li>
-        <li><b>📱 iOS Engineering:</b> Memperdalam Swift, SwiftUI, Xcode, SpriteKit, serta arsitektur modern iOS.</li>
-        <li><b>🤖 AI & Data Integration:</b> Eksperimen integrasi model Computer Vision & Deep Learning ke aplikasi iOS.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">👯 Open for Collaboration</h4>
-      <hr/>
-      <p>Saya sangat antusias untuk berkolaborasi dalam proyek-proyek seru yang melintas disiplin ilmu:</p>
-      <ul>
-        <li><b>📱 Mobile & iOS Engineering</b> (Swift / Apple Ecosystem)</li>
-        <li><b>📊 Data Science & Deep Learning Projects</b></li>
-        <li><b>🎯 Product Management & UX Strategy</b></li>
-        <li><b>📈 Growth Marketing & Public Pitching</b></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/SebastianDarren/Petik.in"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/petik-dark.svg">
+    <img src="./assets/petik-light.svg" width="49%" alt="Petik.in: real-time guitar chord recognition on iPhone">
+  </picture></a>
+  <a href="https://github.com/SebastianDarren/RapiTriage"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rapitriage-dark.svg">
+    <img src="./assets/rapitriage-light.svg" width="49%" alt="RapiTriage: ER triage assistant with XGBoost">
+  </picture></a>
+</p>
+<p>
+  <a href="https://github.com/SebastianDarren/VehicleSentimentAnalysis"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sentiment-dark.svg">
+    <img src="./assets/sentiment-light.svg" width="49%" alt="VehicleSentimentAnalysis: IndoBERT vs IndoBERTweet on EV comments">
+  </picture></a>
+  <a href="https://github.com/SebastianDarren/FaceEmoticon"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/faceemoticon-dark.svg">
+    <img src="./assets/faceemoticon-light.svg" width="49%" alt="FaceEmoticon: facial expression to emoji">
+  </picture></a>
+</p>
+<p>
+  <a href="https://github.com/SebastianDarren/YAQEEN"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/yaqeen-dark.svg">
+    <img src="./assets/yaqeen-light.svg" width="49%" alt="YAQEEN: native iOS app in pure Swift">
+  </picture></a>
+  <a href="https://selerine.vercel.app"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/selerine-dark.svg">
+    <img src="./assets/selerine-light.svg" width="49%" alt="Selerine: banking app concept on the web">
+  </picture></a>
+</p>
 
----
+A few smaller ones: [SePang](https://github.com/SebastianDarren/SePang), a React and Tailwind web app, and [a portfolio site](https://portofoliokeziavalerine.vercel.app) I designed and shipped for a client. I also keep a running set of experiments with GANs, CNN image classification, and SpriteKit animation.
 
-## 🛠️ The Tech & Power Stack
+<br/>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-now-dark.svg">
+  <img src="./assets/section-now-light.svg" width="100%" alt="Right now">
+</picture>
 
-### 📱 iOS & Apple Ecosystem
-[![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://swift.org)
-[![SwiftUI](https://img.shields.io/badge/SwiftUI-007ACC?style=for-the-badge&logo=swift&logoColor=white)](https://developer.apple.com/xcode/swiftui/)
-[![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)](https://developer.apple.com/xcode/)
-[![SpriteKit](https://img.shields.io/badge/SpriteKit-000000?style=for-the-badge&logo=apple&logoColor=white)](#)
-
-### 🤖 Data Science, AI & Computer Vision
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)](https://keras.io)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://tensorflow.org)
-[![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](#)
-
-### 🎙️ Product, Marketing & Leadership
-[![Public Speaking](https://img.shields.io/badge/Public_Speaking-FF007F?style=for-the-badge&logo=speakerdeck&logoColor=white)](#)
-[![Product Marketing](https://img.shields.io/badge/Product_Marketing-00D26A?style=for-the-badge&logo=target&logoColor=white)](#)
-[![Product Management](https://img.shields.io/badge/Product_Management-007ACC?style=for-the-badge&logo=trello&logoColor=white)](#)
-[![Pitching & Presentation](https://img.shields.io/badge/Pitching_%26_Presentation-8E44AD?style=for-the-badge&logo=google-slides&logoColor=white)](#)
-
-</div>
-
----
-
-## 🚀 Highlighted Works
+<br/><br/>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎸 Petik.in</h3>
-      <p align="center"><b>Real-time Guitar Chord Progression & Camera Detection</b></p>
-      <hr/>
-      <ul>
-        <li>Aplikasi iOS berbasis <b>SwiftUI</b> dengan fitur deteksi kord gitar langsung via kamera.</li>
-        <li>Mengintegrasikan model Deep Learning (<b>Keras / TensorFlow Lite</b>) real-time.</li>
-        <li>Dirancang dengan fokus pada UX intuitif dan value pasar bagi pemula gitar.</li>
-      </ul>
-      <br/>
-      <p align="center">
-        <code>SwiftUI</code> • <code>TFLite</code> • <code>Product UX</code>
-      </p>
-      <p align="center">
-        <a href="https://github.com/SebastianDarren/Petik.in"><b>📂 Explore Repository »</b></a>
-      </p>
+    <th width="50%" align="left">What I'm doing</th>
+    <th width="50%" align="left">What I'd love to work on with you</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <p>Going through challenge-based learning at the Apple Developer Academy, which mostly means working in small teams on real problems for real people.</p>
+      <p>Getting deeper into Swift, SwiftUI, Xcode and SpriteKit, and learning how to structure an iOS app so it stays easy to change.</p>
+      <p>Figuring out how to fit computer vision and deep learning models into iOS apps without making them slow.</p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📱 YAQEEN</h3>
-      <p align="center"><b>Native iOS Modular Application</b></p>
-      <hr/>
-      <ul>
-        <li>Aplikasi native iOS dengan implementasi <b>100% Pure Swift</b>.</li>
-        <li>Berfokus pada arsitektur modular, *clean code*, serta performa UI/UX yang mulus.</li>
-        <li>Dirancang dengan struktur code/branching profesional.</li>
-      </ul>
-      <br/>
-      <p align="center">
-        <code>Swift</code> • <code>Xcode</code> • <code>Modular Architecture</code>
-      </p>
-      <p align="center">
-        <a href="https://github.com/SebastianDarren/YAQEEN"><b>📂 Explore Repository »</b></a>
-      </p>
+    <td valign="top">
+      <p>I like projects that sit between a few different fields. If yours touches any of these, I'm in:</p>
+      <p>iOS and mobile apps in Swift and the Apple ecosystem<br/>
+      Frontend for the web<br/>
+      Data science and deep learning<br/>
+      Product decisions and UX<br/>
+      Growth, marketing, and pitching an idea on stage</p>
     </td>
   </tr>
 </table>
 
-<details>
-  <summary><b>🧠 Deep Learning & Computer Vision Experiments (Click to Expand)</b></summary>
-  <br/>
-  <ul>
-    <li><b>Generative Adversarial Networks (DCGAN):</b> Pelatihan model arsitektur generator-diskriminator untuk sintesis visual gambar.</li>
-    <li><b>CIFAR-100 Image Classification:</b> Eksperimen model CNN untuk pengenalan 100 kelas objek visual dengan evaluasi kurva akurasi/loss.</li>
-    <li><b>Interactive UI & Sprite Animations:</b> Eksperimen animasi berbasis physics/spritesheet di Xcode menggunakan SpriteKit.</li>
-  </ul>
-</details>
+<br/>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg">
+  <img src="./assets/section-stack-light.svg" width="100%" alt="Stack">
+</picture>
 
-## 📈 Activity & Stats
+<br/><br/>
 
-<div align="center">
+<sub>iOS and mobile</sub><br/>
+<img src="https://skillicons.dev/icons?i=swift,apple,flutter,dart&theme=dark" />
 
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=SebastianDarren&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebastianDarren&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<sub>Frontend</sub><br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" />
 
-  <br/><br/>
+<sub>Data science, machine learning and AI</sub><br/>
+<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch&theme=dark" />
 
-  <!-- Streak Stats Card -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SebastianDarren&theme=tokyonight&hide_border=true" width="90%" />
+<sub>Design and tools</sub><br/>
+<img src="https://skillicons.dev/icons?i=figma,git,github,supabase,vercel&theme=dark" />
 
-</div>
+<br/><br/>
 
----
+If your idea involves a camera, a model, and a good interface, I'd love to hear it.
 
-<div align="center">
-  
-  <p><i>"Code with precision, pitch with passion, build for impact."</i></p>
-  
-  <!-- Profile Visitors Counter -->
-  <img src="https://komarev.com/ghpvc/?username=SebastianDarren&color=007acc&style=flat-square&label=Profile+Views" />
+[Email](mailto:YOUR_EMAIL) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) &nbsp;·&nbsp; [Instagram](https://instagram.com/YOUR_INSTAGRAM)
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="Code with precision, pitch with passion, build for impact.">
+</picture>
+
+<sub>Every animation on this page is a hand-written SVG. No GIFs, no JavaScript.</sub>
