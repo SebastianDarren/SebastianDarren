@@ -105,17 +105,10 @@ A few smaller ones: [SePang](https://github.com/SebastianDarren/SePang), a React
 
 <br/><br/>
 
-<sub>iOS and mobile</sub><br/>
-<img src="https://skillicons.dev/icons?i=swift,apple,flutter,dart&theme=dark" />
-
-<sub>Frontend</sub><br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" />
-
-<sub>Data science, machine learning and AI</sub><br/>
-<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch&theme=dark" />
-
-<sub>Design and tools</sub><br/>
-<img src="https://skillicons.dev/icons?i=figma,git,github,supabase,vercel&theme=dark" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Stack: Swift, SwiftUI, Xcode, SpriteKit, Core ML, Flutter, Dart, HTML and CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Python, TensorFlow, TensorFlow Lite, PyTorch, Keras, Hugging Face, XGBoost, Figma, Git, GitHub, Supabase, Vercel">
+</picture>
 
 <br/><br/>
 
