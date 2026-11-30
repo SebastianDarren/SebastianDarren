@@ -120,5 +120,3 @@ Want to build something together? I'm one click away.
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <img src="./assets/footer-light.svg" width="100%" alt="Code with precision, pitch with passion, build for impact.">
 </picture>
-
-<sub>Every animation on this page is a hand-written SVG. No GIFs, no JavaScript.</sub>
