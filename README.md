@@ -112,7 +112,7 @@ A few smaller ones: [SePang](https://github.com/SebastianDarren/SePang), a React
 
 <br/><br/>
 
-If your idea involves a camera, a model, and a good interface, I'd love to hear it.
+Want to build something together? I'm one click away.
 
 [Email](mailto:sebastiandarren88@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/sebastian-darren) &nbsp;·&nbsp; [Instagram](https://instagram.com/basdarr)
 
