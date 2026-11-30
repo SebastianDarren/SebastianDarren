@@ -121,7 +121,7 @@ A few smaller ones: [SePang](https://github.com/SebastianDarren/SePang), a React
 
 If your idea involves a camera, a model, and a good interface, I'd love to hear it.
 
-[Email](mailto:YOUR_EMAIL) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) &nbsp;·&nbsp; [Instagram](https://instagram.com/YOUR_INSTAGRAM)
+[Email](mailto:sebastiandarren88@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/sebastian-darren) &nbsp;·&nbsp; [Instagram](https://instagram.com/basdarr)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
